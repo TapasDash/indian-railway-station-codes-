@@ -1,0 +1,42 @@
+{
+  "name": "indian-railway-station-codes",
+  "version": "1.0.0",
+  "description": "High-performance, zero-dependency bi-directional Indian Railway station code searching library",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "fetch-data": "tsx scripts/fetch-stations.ts",
+    "prebuild": "npm run fetch-data",
+    "build": "tsup",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "indian railways",
+    "station codes",
+    "irctc",
+    "railway",
+    "search",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "tsx": "^4.19.1",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.2",
+    "vitest": "^2.1.1"
+  }
+}
